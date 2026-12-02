@@ -353,4 +353,5 @@ The options used by the requestFunction.  Must be in the style of [fetchinit](ht
 
 ## License
 
-MIT © [Matheus Fernandes](http://matheus.top), forked and maintained by [Aidan Welch](https://github.com/AidanWelch).
+MIT © [Matheus Fernandes](http://matheus.top), which was then forked and maintained [Vitaliy Potapov](https://github.com/vitalets), 
+which was then forked and maintained by [Aidan Welch](https://github.com/AidanWelch).
