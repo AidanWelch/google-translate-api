@@ -345,8 +345,11 @@ Type: `object`
 The options used by the requestFunction.  Must be in the style of [fetchinit](https://developer.mozilla.org/en-US/docs/Web/API/fetch).
 
 
-## Related projects
-* [Translateer](https://github.com/Songkeys/Translateer) - uses Puppeteer to access Google Translate API.
+## Cool things using google-translate-api-x
+> If you are working on something feel free to open a PR or issue to have it included!
+
+- [ProgressiveImmersion](https://github.com/AidanWelch/ProgressiveImmersion) - A browser extension that progressively immerses you in a language.
+- [SillyTavern](https://github.com/sillytavern/SillyTavern) - LLM Frontend for Power Users.
 
 ## License
 
