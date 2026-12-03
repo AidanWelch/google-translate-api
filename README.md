@@ -350,6 +350,7 @@ The options used by the requestFunction.  Must be in the style of [fetchinit](ht
 
 - [ProgressiveImmersion](https://github.com/AidanWelch/ProgressiveImmersion) - A browser extension that progressively immerses you in a language.
 - [SillyTavern](https://github.com/sillytavern/SillyTavern) - LLM Frontend for Power Users.
+- [mindcraft](https://github.com/mindcraft-bots/mindcraft) - Minecraft AI with LLMs+Mineflayer 
 
 ## License
 
